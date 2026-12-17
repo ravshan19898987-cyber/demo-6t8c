@@ -1,0 +1,65 @@
+{
+ "shop_name": "Namangan Gullari 🌹",
+ "currency": "so'm",
+ "banner": {
+  "small": "Namangandan yetkazib berish",
+  "title": "Gul va sovg'alar"
+ },
+ "categories": [
+  {
+   "id": "gullar",
+   "name": "💐 Guldastalar",
+   "products": [
+    {
+     "id": "n1",
+     "name": "Pushti atirgul yurak (qora qanotli)",
+     "price": 650000,
+     "desc": "Demo narx. Haqiqiy narx do'kon egasi bilan belgilanadi.",
+     "photo": "n1.jpg",
+     "video": "v_n1.mp4"
+    },
+    {
+     "id": "n2",
+     "name": "Qizil atirgul yurak (qora qanotli)",
+     "price": 700000,
+     "desc": "Demo narx. Haqiqiy narx do'kon egasi bilan belgilanadi.",
+     "photo": "n2.jpg",
+     "video": "v_n2.mp4",
+     "old_price": 780000
+    },
+    {
+     "id": "n3",
+     "name": "Pushti-oq atirgullar (oq qanotli)",
+     "price": 600000,
+     "desc": "Demo narx. Haqiqiy narx do'kon egasi bilan belgilanadi.",
+     "photo": "n3.jpg",
+     "video": "v_n3.mp4"
+    },
+    {
+     "id": "n4",
+     "name": "Atirgullar guldastasi (vazada)",
+     "price": 320000,
+     "desc": "Demo narx. Haqiqiy narx do'kon egasi bilan belgilanadi.",
+     "photo": "n4.jpg",
+     "video": "v_n4.mp4"
+    },
+    {
+     "id": "n5",
+     "name": "Pushti atirgul (1 dona)",
+     "price": 35000,
+     "desc": "Demo narx. Haqiqiy narx do'kon egasi bilan belgilanadi.",
+     "photo": "n5.jpg",
+     "video": "v_n5.mp4"
+    },
+    {
+     "id": "n6",
+     "name": "Pion atirgul (1 dona)",
+     "price": 40000,
+     "desc": "Demo narx. Haqiqiy narx do'kon egasi bilan belgilanadi.",
+     "photo": "n6.jpg",
+     "video": "v_n6.mp4"
+    }
+   ]
+  }
+ ]
+}
